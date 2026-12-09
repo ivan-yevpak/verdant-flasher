@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdant Flasher</title>
+<style>
+  :root { --bg:#0d1510; --fg:#d7e8d4; --acc:#5fbf6e; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f4f8f3; --fg:#1d2b1f; } }
+  body { background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, sans-serif;
+         max-width:640px; margin:0 auto; padding:48px 16px; }
+  h1 { color:var(--acc); }
+  code { background:rgba(127,127,127,.15); padding:2px 6px; border-radius:4px; }
+  esp-web-install-button { --esp-tools-button-color:var(--acc); }
+</style>
+</head>
+<body>
+<h1>Verdant — прошивка з браузера</h1>
+<p>Підключи плату по USB (порт лівіше кнопки RST — це USB-OTG) і натисни кнопку.
+Працює в Chrome / Edge. Нічого встановлювати не треба.</p>
+<script type="module" src="https://unpkg.com/esp-web-tools@10.1.1/dist/web/install-button.js?module"
+        integrity="sha384-GTdfFVaTqjGAB6rkiyDt7OE2P/4tWRRDDzhqSVp5vM5JUTFTvziwyu9AM+ImqOyw"
+        crossorigin="anonymous"></script>
+<esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+<p><b>Не знаходить порт або прошивка не стартує?</b> Затисни BOOT на модулі, натисни й відпусти RST,
+відпусти BOOT — і натисни кнопку ще раз. Після прошивки натисни RST.</p>
+<p>Кастомна прошивка (<code>.bin</code>)? Меню приладу → Advanced → OTA update... →
+<code>http://192.168.4.1/update</code>, або переший повністю тут.</p>
+<p lang="en"><small>Verdant plant synth — browser flasher (Chrome/Edge, WebSerial). Plug the board in over USB and
+press the button. Port not found: hold BOOT, tap RST, release BOOT, try again.</small></p>
+</body>
+</html>
