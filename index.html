@@ -2,6 +2,9 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
+<!-- scripts only from this pinned esp-web-tools build (its chunks are relative, no other hosts); data only from this site -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://unpkg.com/esp-web-tools@10.1.1/dist/web/; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verdant Flasher</title>
 <style>
@@ -26,6 +29,7 @@
 відпусти BOOT — і натисни кнопку ще раз. Після прошивки натисни RST.</p>
 <p>Кастомна прошивка (<code>.bin</code>)? Меню приладу → Advanced → OTA update... →
 <code>http://192.168.4.1/update</code>, або переший повністю тут.</p>
+<p><small>Контрольні суми файлів прошивки: <a href="SHA256SUMS">SHA256SUMS</a>.</small></p>
 <p lang="en"><small>Verdant plant synth — browser flasher (Chrome/Edge, WebSerial). Plug the board in over USB and
 press the button. Port not found: hold BOOT, tap RST, release BOOT, try again.</small></p>
 </body>
