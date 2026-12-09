@@ -14,23 +14,29 @@
          max-width:640px; margin:0 auto; padding:48px 16px; }
   h1 { color:var(--acc); }
   code { background:rgba(127,127,127,.15); padding:2px 6px; border-radius:4px; }
+  a { color:var(--acc); }
   esp-web-install-button { --esp-tools-button-color:var(--acc); }
 </style>
 </head>
 <body>
 <h1>Verdant — прошивка з браузера</h1>
-<p>Підключи плату по USB (порт лівіше кнопки RST — це USB-OTG) і натисни кнопку.
-Працює в Chrome / Edge. Нічого встановлювати не треба.</p>
+<p>Підключи плату кабелем USB-C — у той роз'єм модуля, що лівіше кнопки RST, — і натисни кнопку.
+Працює в Chrome / Edge на комп'ютері. Нічого встановлювати не треба.</p>
 <script type="module" src="https://unpkg.com/esp-web-tools@10.1.1/dist/web/install-button.js?module"
         integrity="sha384-GTdfFVaTqjGAB6rkiyDt7OE2P/4tWRRDDzhqSVp5vM5JUTFTvziwyu9AM+ImqOyw"
         crossorigin="anonymous"></script>
 <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+<p><b>Успіх:</b> після прошивки й RST світлодіод на модулі тричі блимає зеленим, а на екрані — «Calm · Choir».
+На питання «Erase device?» при першій прошивці відповідай так; при оновленні «так» зітре збережені пресети й налаштування.</p>
 <p><b>Не знаходить порт або прошивка не стартує?</b> Затисни BOOT на модулі, натисни й відпусти RST,
 відпусти BOOT — і натисни кнопку ще раз. Після прошивки натисни RST.</p>
 <p>Кастомна прошивка (<code>.bin</code>)? Меню приладу → Advanced → OTA update... →
 <code>http://192.168.4.1/update</code>, або переший повністю тут.</p>
 <p><small>Контрольні суми файлів прошивки: <a href="SHA256SUMS">SHA256SUMS</a>.</small></p>
-<p lang="en"><small>Verdant plant synth — browser flasher (Chrome/Edge, WebSerial). Plug the board in over USB and
-press the button. Port not found: hold BOOT, tap RST, release BOOT, try again.</small></p>
+<h2 lang="en">English</h2>
+<p lang="en">Verdant plant synth — browser flasher (desktop Chrome/Edge). Plug a USB-C cable into the module's port
+left of the RST button and press the button above. Port not found or no start: hold BOOT, tap RST, release BOOT,
+press the button again; tap RST after flashing. Success: the module LED blinks green three times and the screen
+shows "Calm · Choir". "Erase device?" — yes on the first flash; on an update, yes wipes saved presets and settings.</p>
 </body>
 </html>
